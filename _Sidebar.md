@@ -1,5 +1,5 @@
 ### Navigation
-- Homepage
+- [Homepage](https://github.com/T-T-Team/CollectorsAlbum/wiki)
 - Datapack development
   - Cards
   - Categories
