@@ -59,4 +59,7 @@ Navigate into the `categories` directory and create new file `<category>.json` -
 ```
 We will keep the `cards` element empty for now, as we first need to create new card definitions for each dye. So we will revisit this after cards are added.
 
+If we add it into the game now, you will see the custom category in album, but without any slots
+![Empty category](https://github.com/T-T-Team/CollectorsAlbum-ExampleAddon/blob/main/images/empty_category.png?raw=true)
+
 ## Defining new cards
