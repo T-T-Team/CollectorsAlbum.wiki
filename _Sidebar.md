@@ -1,6 +1,6 @@
 ### Navigation
 - [Homepage](https://github.com/T-T-Team/CollectorsAlbum/wiki)
-- [Example addon guide](https://github.com/T-T-Team/CollectorsAlbum/wiki/Custom-addon-%E2%80%90-Step-by-step)
+- [Example addon - step by step](https://github.com/T-T-Team/CollectorsAlbum/wiki/Custom-addon-%E2%80%90-Step-by-step)
 - Addon development
   - [Cards](https://github.com/T-T-Team/CollectorsAlbum/wiki/Cards)
   - [Categories](https://github.com/T-T-Team/CollectorsAlbum/wiki/Categories)
