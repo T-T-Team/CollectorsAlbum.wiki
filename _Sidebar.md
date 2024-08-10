@@ -1,6 +1,6 @@
 ### Navigation
 - [Homepage](https://github.com/T-T-Team/CollectorsAlbum/wiki)
-- Datapack development
+- Addon development
   - [Cards](https://github.com/T-T-Team/CollectorsAlbum/wiki/Cards)
   - [Categories](https://github.com/T-T-Team/CollectorsAlbum/wiki/Categories)
   - [Bonuses](https://github.com/T-T-Team/CollectorsAlbum/wiki/Bonuses)
