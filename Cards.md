@@ -1,7 +1,7 @@
 Cards are one of the main structures of this mod. They are used to link card declarations with items in the game.
 
 # Data path
-`/data/<mod_id>/album/cards`
+`/data/<namespace>/album/cards`
 
 # Card types
 There are currently 2 supported card types:
