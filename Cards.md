@@ -3,14 +3,6 @@ Cards are one of the main structures of this mod. They are used to link card dec
 # Data path
 `/data/<mod_id>/album/cards`
 
-# JSON structure
-```
-{
-  "type": <card type identifier>,
-  ...<card type attributes>
-}
-```
-
 # Card types
 There are currently 2 supported card types:
 - Simple Card - `collectorsalbum:card`
