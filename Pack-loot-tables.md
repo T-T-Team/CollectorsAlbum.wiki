@@ -11,3 +11,6 @@ Unlike `Custom` packs the `Normal` and `Repacked` card packs have already built 
 
 # Loot table drop types
 Drop generation utilizes custom subsystem which has defined drop provider types [HERE](https://github.com/T-T-Team/CollectorsAlbum/wiki/Item-drops)
+
+# Example implementation
+[Custom card pack](https://github.com/T-T-Team/CollectorsAlbum-ExampleAddon/blob/main/dyes_addon/data/dyes/album/packs/dyes_drops.json)
