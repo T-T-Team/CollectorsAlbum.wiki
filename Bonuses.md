@@ -155,3 +155,6 @@ Filter applied on specific category. Allows filtering on single cards by their r
 }
 ```
 </details>
+
+## Example implementation
+[Speed III bonus for 16 cards in category](https://github.com/T-T-Team/CollectorsAlbum-ExampleAddon/blob/main/dyes_addon/data/dyes/album/bonus/dyes_speed.json)
