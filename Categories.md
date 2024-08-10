@@ -1,5 +1,8 @@
 Categories are used to group specific cards together - for example mob related cards, tool related cards and apply various bonuses based on total collected cards within your album.
 
+# Data path
+`/data/<namespace>/album/categories/`
+
 # JSON Structure
 ```json
 {
