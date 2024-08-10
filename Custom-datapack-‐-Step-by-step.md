@@ -55,7 +55,7 @@ What is each directory for?
 - packs - Card pack loot tables
 
 # Defining new card category
-_See [Category page]() for more details about the data schema_ <br><br>
+_See [Category page](https://github.com/T-T-Team/CollectorsAlbum/wiki/Categories) for more details about the data schema_ <br><br>
 Navigate into the `categories` directory and create new file `<category>.json` - we will use `dyes.json`
 
 <details>
@@ -104,7 +104,7 @@ Since we have created category for dyes, we will define vanilla dyes as cards. I
 ```
 </details>
 
-And now repeat the process for each card. Also please note that we are creating simple cards which have no rarity assigned, but you can use rarities if you wish to. See [Cards](https://github.com/T-T-Team/CollectorsAlbum/wiki/Custom-datapack-%E2%80%90-Step-by-step/) page for more details.
+And now repeat the process for each card. Also please note that we are creating simple cards which have no rarity assigned, but you can use rarities if you wish to. See [Cards](https://github.com/T-T-Team/CollectorsAlbum/wiki/Cards) page for more details.
 
 We can also test in ingame again to check that cards have been assigned correctly <br>
 
@@ -210,7 +210,7 @@ And now we can see that the slots are spread more nicely over the pages. You wil
 Okay, so now we have new category, 16 new cards which can be added to category, but thats it. So lets add some bonus for filling the category.
 
 # Defining new bonus
-So we have decided that we want to give Speed III effect to all players who fill the Dyes album category. So now we will define custom bonus for this specific category. Please note that there can be multiple approaches, but in this example we will use validator for album card count in specific category. For more details visit the [Album bonuses]() page.
+So we have decided that we want to give Speed III effect to all players who fill the Dyes album category. So now we will define custom bonus for this specific category. Please note that there can be multiple approaches, but in this example we will use validator for album card count in specific category. For more details visit the [Album bonuses](https://github.com/T-T-Team/CollectorsAlbum/wiki/Bonuses) page.
 
 <details>
 <summary><code>/data/dyes/album/bonus/dyes_speed.json</code></summary>
@@ -361,7 +361,7 @@ We will first need to define custom loot table
 ```
 </details>
 
-This loot table will always generate between 2-5 cards and each card will hold random dye from the 16 dyes defined in the file. This means that on every pack opening you have chance to obtain up to 5 unique dye drops.
+This loot table will always generate between 2-5 cards and each card will hold random dye from the 16 dyes defined in the file. This means that on every pack opening you have chance to obtain up to 5 unique dye drops. Visit [Pack loot tables](https://github.com/T-T-Team/CollectorsAlbum/wiki/Pack-loot-tables) page for more details about drops.
 
 But how to attach this drop into custom card pack? Since loot table path can be set on items using `collectorsalbum:pack_drops_table` item component, we will use `/give` command for it - but you can add it for example into vanilla loot tables, custom mod loot tables and so on.
 ```
@@ -405,6 +405,8 @@ This pack has 25% chance that it will drop Custom Epic Card package with custom 
 ![Mob drop](https://github.com/T-T-Team/CollectorsAlbum-ExampleAddon/blob/main/images/mob_drop.png?raw=true)
 
 As you can see, the item was dropped from vanilla zombie as expected.
+
+Consider to check [Mob drops](https://github.com/T-T-Team/CollectorsAlbum/wiki/Mob-drops) page for more details about mob drops.
 
 # Conclusion
 Hopefully this guide was comprehensive to follow and helped you to create custom addon. The full datapack sources can be found in [this repository](https://github.com/T-T-Team/CollectorsAlbum-ExampleAddon/tree/main/dyes_addon) so feel free to use it as base for your addons.
