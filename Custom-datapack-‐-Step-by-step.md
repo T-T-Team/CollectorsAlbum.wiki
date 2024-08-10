@@ -229,3 +229,174 @@ This bonus will be applied only when the category contains 16 or more cards - an
 Now when we open the bonuses page, we can see that new bonus has been added. I have filled out completely the Dyes category and the bonus has been applied as can be seen on this page.
 
 ![Bonus](https://github.com/T-T-Team/CollectorsAlbum-ExampleAddon/blob/main/images/bonus.png?raw=true)
+
+
+# Custom card pack
+What if we want to create custom card pack which will drop only cards for our category (in this case dyes)? This mod adds `Custom card pack` items for each category, which can be used for this functionality - but you can also override the loot tables on the default packs if you want.
+
+We will first need to define custom loot table
+
+<details>
+<summary><code>/data/dyes/album/packs/dyes_drops.json</code></summary>
+
+```json
+{
+  "type": "collectorsalbum:repeated",
+  "times": {
+    "type": "collectorsalbum:random",
+    "min": 2,
+    "max": 5
+  },
+  "item": {
+    "type": "collectorsalbum:random_item",
+    "items": [
+      {
+        "type": "collectorsalbum:item",
+        "itemStack": {
+          "id": "minecraft:white_dye"
+        }
+      },
+      {
+        "type": "collectorsalbum:item",
+        "itemStack": {
+          "id": "minecraft:light_gray_dye"
+        }
+      },
+      {
+        "type": "collectorsalbum:item",
+        "itemStack": {
+          "id": "minecraft:gray_dye"
+        }
+      },
+      {
+        "type": "collectorsalbum:item",
+        "itemStack": {
+          "id": "minecraft:black_dye"
+        }
+      },
+      {
+        "type": "collectorsalbum:item",
+        "itemStack": {
+          "id": "minecraft:brown_dye"
+        }
+      },
+      {
+        "type": "collectorsalbum:item",
+        "itemStack": {
+          "id": "minecraft:red_dye"
+        }
+      },
+      {
+        "type": "collectorsalbum:item",
+        "itemStack": {
+          "id": "minecraft:orange_dye"
+        }
+      },
+      {
+        "type": "collectorsalbum:item",
+        "itemStack": {
+          "id": "minecraft:yellow_dye"
+        }
+      },
+      {
+        "type": "collectorsalbum:item",
+        "itemStack": {
+          "id": "minecraft:lime_dye"
+        }
+      },
+      {
+        "type": "collectorsalbum:item",
+        "itemStack": {
+          "id": "minecraft:green_dye"
+        }
+      },
+      {
+        "type": "collectorsalbum:item",
+        "itemStack": {
+          "id": "minecraft:cyan_dye"
+        }
+      },
+      {
+        "type": "collectorsalbum:item",
+        "itemStack": {
+          "id": "minecraft:light_blue_dye"
+        }
+      },
+      {
+        "type": "collectorsalbum:item",
+        "itemStack": {
+          "id": "minecraft:blue_dye"
+        }
+      },
+      {
+        "type": "collectorsalbum:item",
+        "itemStack": {
+          "id": "minecraft:purple_dye"
+        }
+      },
+      {
+        "type": "collectorsalbum:item",
+        "itemStack": {
+          "id": "minecraft:magenta_dye"
+        }
+      },
+      {
+        "type": "collectorsalbum:item",
+        "itemStack": {
+          "id": "minecraft:pink_dye"
+        }
+      }
+    ]
+  }
+}
+```
+</details>
+
+This loot table will always generate between 2-5 cards and each card will hold random dye from the 16 dyes defined in the file. This means that on every pack opening you have chance to obtain up to 5 unique dye drops.
+
+But how to attach this drop into custom card pack? Since loot table path can be set on items using `collectorsalbum:pack_drops_table` item component, we will use `/give` command for it - but you can add it for example into vanilla loot tables, custom mod loot tables and so on.
+```
+/give @s collectorsalbum:epic_custom_card_pack[collectorsalbum:pack_drops_table="dyes:dyes_drops"]
+```
+
+This will give us the epic custom pack. When you hover over the item, you should see that the custom path is visible in the tooltip. And when opening the pack, the dyes are dropped as expected
+
+![Drops](https://github.com/T-T-Team/CollectorsAlbum-ExampleAddon/blob/main/images/custom_pack_opening.png?raw=true)
+
+# Adding custom pack into mob drops
+We can add this custom pack into mob drops instead of adding it into structure generation, etc. For this we will define new mob drop file
+
+<details>
+<summary><code>/data/dyes/album/mobs/dye_pack.json</code></summary>
+
+```json
+{
+  "type": "collectorsalbum:entity_filter",
+  "filter": "collectorsalbum:monster",
+  "pass": {
+    "type": "collectorsalbum:random_chance",
+    "chance": 0.25,
+    "item": {
+      "type": "collectorsalbum:item",
+      "itemStack": {
+        "id": "collectorsalbum:epic_custom_card_pack",
+        "components": {
+          "collectorsalbum:pack_drops_table": "dyes:dyes_drops",
+          "minecraft:custom_name": "{\"text\":\"Dyes pack\",\"color\":\"dark_purple\",\"italic\":false,\"bold\":true}"
+        }
+      }
+    }
+  }
+}
+```
+</details>
+
+This pack has 25% chance that it will drop Custom Epic Card package with custom name and our loot table set for drops from mobs added into the `collectorsalbum:monster` tag.
+
+![Mob drop](https://github.com/T-T-Team/CollectorsAlbum-ExampleAddon/blob/main/images/mob_drop.png?raw=true)
+
+As you can see, the item was dropped from vanilla zombie as expected.
+
+# Conclusion
+Hopefully this guide was comprehensive to follow and helped you to create custom addon. The full datapack sources can be found in [this repository](https://github.com/T-T-Team/CollectorsAlbum-ExampleAddon/tree/main/dyes_addon) so feel free to use it as base for your addons.
+Remember to check pages for each section to see which types can be used, what json schemes are used for each type and so on. If you would like some more features added (for example bonus types) feel free to create issue here on GitHub or let us know in our [Discord](https://discord.gg/WEFYxwS8E3)
