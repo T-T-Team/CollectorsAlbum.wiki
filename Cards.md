@@ -58,3 +58,7 @@ This card type is used for all default cards which have variants for each rarity
 }
 ```
 </details>
+
+## Usage examples:
+- [Simple Card](https://github.com/T-T-Team/CollectorsAlbum-ExampleAddon/blob/main/dyes_addon/data/dyes/album/cards/light_blue_dye.json)
+- [Rarity Card](https://github.com/T-T-Team/CollectorsAlbum/blob/releases/1.21.x/common/src/main/resources/data/collectorsalbum/album/cards/common_cat_card.json)
