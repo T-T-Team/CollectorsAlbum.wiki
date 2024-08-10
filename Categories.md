@@ -57,3 +57,6 @@ Categories are used to group specific cards together - for example mob related c
   }
 }
 ```
+
+# Examples
+[Custom category](https://github.com/T-T-Team/CollectorsAlbum-ExampleAddon/blob/main/dyes_addon/data/dyes/album/categories/dyes.json)
