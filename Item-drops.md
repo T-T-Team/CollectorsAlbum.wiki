@@ -181,6 +181,7 @@ Checks that entity within operational context has specific tag. Applicable only 
 {
   "type": "collectorsalbum:entity_filter", // Identifier
   "filter": "collectorsalbum:monster", // The entity tag identifier
+  "blacklist": false, // since 2.1.6, converts this filter to blacklist mode - entities defined in the tag won't drop
   "pass": {
     "type": "collectorsalbum:item" // Item drop provider to be used when entity HAS the specified tag
   },
