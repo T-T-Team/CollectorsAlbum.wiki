@@ -29,7 +29,8 @@ This card holds only basic attributes for card such as assigned category or poin
   "template": {
     "effectColors": [ "0xFF0000" ], // Color used during card opening. When adding multiple colors remember to also add effectDurations!
     "effectDurations": [ 5 ], // Durations in ticks for each effect stage - in total there are 8 stages, so full animation will take 40 ticks = 2 seconds.
-    "flipSound": "collectorsalbum:flip_rare" // The sound event to be used while flipping the card after opening card pack
+    "flipSound": "collectorsalbum:flip_rare", // The sound event to be used while flipping the card after opening card pack
+    "cardTexture": "my_addon:textures/items/my_custom_card_cover.png" // optionally you can specify custom item texture for card flip
   }
 }
 ```
@@ -51,7 +52,8 @@ This card type is used for all default cards which have variants for each rarity
   "category": "namespace:path", // The custom category identifier
   "points": 1, // Points to be given by this card
   "number": 1, // Card number within category
-  "rarity": "EPIC" // Card rarity - one of COMMON, UNCOMMON, RARE, EPIC, LEGENDARY or MYTHICAL
+  "rarity": "EPIC", // Card rarity - one of COMMON, UNCOMMON, RARE, EPIC, LEGENDARY or MYTHICAL
+  "cardTexture": "my_addon:textures/items/my_custom_card_cover.png" // optionally you can specify custom item texture for card flip
 }
 ```
 </details>
