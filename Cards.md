@@ -1,5 +1,7 @@
 Cards are one of the main structures of this mod. They are used to link card declarations with items in the game.
 
+Adding cards is restricted for only existing items, however in case you want to add completely new items, you can do so using [KubeJS](https://kubejs.com/wiki/tutorials/item-registry) and then assign cards to newly added items.
+
 # Data path
 `/data/<namespace>/album/cards`
 
