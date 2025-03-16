@@ -85,7 +85,7 @@ If we add it into the game now, you will see the custom category in album, but w
 ![Empty category](https://github.com/T-T-Team/CollectorsAlbum-ExampleAddon/blob/main/images/empty_category.png?raw=true)
 
 # Defining new cards
-Okay, we have category now, let's add some cards _(note that cards can be added only for existing items in game!)_.
+Okay, we have category now, let's add some cards _(note that cards can be added only for existing items in game!). In case you want to add new items and add those as cards, you need to define new item using [KubeJS for example](https://kubejs.com/wiki/tutorials/item-registry)._
 
 Since we have created category for dyes, we will define vanilla dyes as cards. Inside the `cards` directory create file for each dye, I will start with `white_dye` - `white_dye.json`
 
