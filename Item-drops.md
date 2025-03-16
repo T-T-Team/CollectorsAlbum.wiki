@@ -194,7 +194,7 @@ Checks that entity within operational context has specific tag. Applicable only 
 
 <details>
 <summary><h2>Monster Entity Filter</h2></summary>
-<b>Identifier:</b> <code>namespace:path</code><br>
+<b>Identifier:</b> <code>collectorsalbum:monster_entity</code><br>
 Specific filter implementation which checks entity implementation class. This case checks that entity is instance of Monster, which can be useful, as this class should be able to take most modded hostile entities without the need to add those entities into specific tags. Applicable only for Mob drops!
 
 <h3>JSON Schema</h3>
