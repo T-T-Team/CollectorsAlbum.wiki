@@ -7,3 +7,4 @@
   - [Bonuses](https://github.com/T-T-Team/CollectorsAlbum/wiki/Bonuses)
   - [Pack loot tables](https://github.com/T-T-Team/CollectorsAlbum/wiki/Pack-loot-tables)
   - [Mob drops](https://github.com/T-T-Team/CollectorsAlbum/wiki/Mob-drops)
+  - [Custom card packs](https://github.com/T-T-Team/CollectorsAlbum/wiki/Custom-card-packs)
