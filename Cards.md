@@ -21,6 +21,7 @@ This card holds only basic attributes for card such as assigned category or poin
 ```json
 {
   "type": "collectorsalbum:card", // Card type identifier
+  "enabled": true, // optional (defaults to true), can be used to disable existing card. Since 2.2.0!
   "id": "my_addon:my_card_id", // Custom card identifier, can be anything
   "item": "minecraft:apple", // Item ID
   "category": "namespace:path", // The custom category identifier
@@ -47,6 +48,7 @@ This card type is used for all default cards which have variants for each rarity
 ```json
 {
   "type": "collectorsalbum:card", // Card type identifier
+  "enabled": true, // optional (defaults to true), can be used to disable existing card. Since 2.2.0!
   "id": "my_addon:my_card_id", // Custom card identifier, can be anything
   "item": "minecraft:apple", // Item ID
   "category": "namespace:path", // The custom category identifier
