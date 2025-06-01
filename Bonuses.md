@@ -13,7 +13,7 @@ Album bonuses are reapplied every 5 seconds - mostly important only for effects
 Applies specific potion effect. Note that all effects have 6s duration by default, this is due to album bonus interval refresh rate being set to 5s seconds. This means that every 5 seconds all bonuses will be reapplied.
 
 ### JSON Schema
-```json
+```js
 {
   "type": "collectorsalbum:effect", // Identifier
   "rewriteExisting": false, // Whether currently active potion effect should be forcefully replaced. Default false
@@ -35,7 +35,7 @@ Applies specific potion effect. Note that all effects have 6s duration by defaul
 Allows you to add custom attribute modifier to specific attribute.
 
 ### JSON Schema
-```json
+```js
 {
   "type": "collectorsalbum:attribute", // Identifier
   "attribute": "minecraft:generic.max_health", // The targetted attribute identifier
@@ -55,7 +55,7 @@ Allows you to add custom attribute modifier to specific attribute.
 Empty attribute implementation. Can be used to overwrite and disable logic of some existing bonus
 
 ### JSON Schema
-```json
+```js
 {
   "type": "collectorsalbum:none", // Identifier
 }
@@ -69,7 +69,7 @@ Empty attribute implementation. Can be used to overwrite and disable logic of so
 Allows you to combine multiple attributes into one and apply each of them
 
 ### JSON Schema
-```json
+```js
 {
   "type": "collectorsalbum:list", // Identifier
   "items": [ // Bonuses which should be applied under this bonus group
@@ -89,7 +89,7 @@ Allows you to combine multiple attributes into one and apply each of them
 Filter which works based on total amount of points within active album
 
 ### JSON Schema
-```json
+```js
 {
   "type": "collectorsalbum:album_point_filter", // Identifier
   "filter": {
@@ -110,7 +110,7 @@ Filter which works based on total amount of points within active album
 Similar to list with only difference being that only first valid bonus within list is applied. So for example when you have 3 bonuses with total album point filters where first filter condition not being fullfilled while the remainig 2 filters can be applied, only the second bonus from list will be applied
 
 ### JSON Schema
-```json
+```js
 {
   "type": "collectorsalbum:first_applicable", // Identifier
   "items": [ // Bonuses which should be applied under this bonus group
@@ -130,7 +130,7 @@ Similar to list with only difference being that only first valid bonus within li
 Filter applied on specific category. Allows filtering on single cards by their rarities, numbers or points. Also allows filtering on entire category for total card count within the category.
 
 ### JSON Schema
-```json
+```js
 {
   "type": "collectorsalbum:category_cards", // Identifier
   "category": "collectorsalbum:nature", // Target category identifier
