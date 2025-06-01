@@ -18,7 +18,7 @@ This card holds only basic attributes for card such as assigned category or poin
 
 <h3>JSON Schema</h3>
 
-```json
+```js
 {
   "type": "collectorsalbum:card", // Card type identifier
   "enabled": true, // optional (defaults to true), can be used to disable existing card. Since 2.2.0!
@@ -45,7 +45,7 @@ This card type is used for all default cards which have variants for each rarity
 
 <h3>JSON Schema</h3>
 
-```json
+```js
 {
   "type": "collectorsalbum:card", // Card type identifier
   "enabled": true, // optional (defaults to true), can be used to disable existing card. Since 2.2.0!
