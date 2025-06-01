@@ -41,6 +41,7 @@ Categories are used to group specific cards together - for example mob related c
     "bookImageHeight": 180, // Total height of the book texture without attached inventory slots. Used for bookmark positions
     "renderSlots": true, // Whether slot textures should be rendered
     "renderSlotCardNumbers": true, // Whether card numbers should be rendered within slots
+    "cardNumberPrefix": "#", // since 2.3.0, allows you to customize card number prefix displayed in album
     "slotCardNumberColor": "#7B5C4C", // Card number color in slots. This field also accepts decimal color - "slotCardNumberColor": 8084556
     "bookmarkItem": "minecraft:apple", // Which item should be displayed as bookmark icon - when not defined, no bookmark is created
     "slotPositions": {
