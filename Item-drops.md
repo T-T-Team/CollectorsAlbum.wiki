@@ -9,7 +9,7 @@ Creates new ItemStack instance and drops it. Allows configuration of itemStack s
 
 <h3>JSON Schema</h3>
 
-```json
+```js
 {
   "type": "collectorsalbum:item", // Identifier
   "itemStack": {
@@ -28,7 +28,7 @@ Drops random item from provided tag.
 
 <h3>JSON Schema</h3>
 
-```json
+```js
 {
   "type": "collectorsalbum:tag", // Identifier
   "tag": "collectorsalbum:cards/common", // The tag identifier
@@ -44,7 +44,7 @@ Empty drop provider, does not generate any item. Can be used to override existin
 
 <h3>JSON Schema</h3>
 
-```json
+```js
 {
   "type": "collectorsalbum:none", // Identifier
 }
@@ -58,7 +58,7 @@ Generates the nested drop provider multiple times. Used for example to obtain 5 
 
 <h3>JSON Schema</h3>
 
-```json
+```js
 {
   "type": "collectorsalbum:repeated", // Identifier
   "times": 3, // How many drops should be generated
@@ -79,7 +79,7 @@ Where `N` is your item's weight and `M` is total weight of all items within the 
 
 <h3>JSON Schema</h3>
 
-```json
+```js
 {
   "type": "collectorsalbum:weighted_select", // Identifier
   "value": {
@@ -106,7 +106,7 @@ Allows you to group multiple drop providers into one - all sub items are process
 
 <h3>JSON Schema</h3>
 
-```json
+```js
 {
   "type": "collectorsalbum:list", // Identifier
   "items": [
@@ -125,7 +125,7 @@ Picks random item provider from list and processes only the single item.
 
 <h3>JSON Schema</h3>
 
-```json
+```js
 {
   "type": "collectorsalbum:random_item", // Identifier
   "items": [
@@ -144,7 +144,7 @@ Allows you to specify chance that the item provider will be processed. For examp
 
 <h3>JSON Schema</h3>
 
-```json
+```js
 {
   "type": "collectorsalbum:random_chance", // Identifier
   "chance": 0.5, // Chance of drop - 1.0 = 100%, 0.5 = 50%
@@ -162,7 +162,7 @@ Allows you to use drop provider from another file.
 
 <h3>JSON Schema</h3>
 
-```json
+```js
 {
   "type": "collectorsalbum:reference", // Identifier
   "reference": "collectorsalbum:other_table" // Resource identifier - for example file '/data/my_addon/album/packs/custom_pack.json' will have identifier 'my_addon:custom_pack'
@@ -177,7 +177,7 @@ Checks that entity within operational context has specific tag. Applicable only 
 
 <h3>JSON Schema</h3>
 
-```json
+```js
 {
   "type": "collectorsalbum:entity_filter", // Identifier
   "filter": "collectorsalbum:monster", // The entity tag identifier
@@ -199,7 +199,7 @@ Specific filter implementation which checks entity implementation class. This ca
 
 <h3>JSON Schema</h3>
 
-```json
+```js
 {
   "type": "collectorsalbum:monster_filter", // Identifier
   "pass": {
