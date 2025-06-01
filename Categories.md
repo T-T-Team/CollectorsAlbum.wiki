@@ -4,7 +4,7 @@ Categories are used to group specific cards together - for example mob related c
 `/data/<namespace>/album/categories/`
 
 # JSON Structure
-```json
+```js
 {
   "type": "collectorsalbum:category", // Card category identifier, currently there is only single implementation supported
   "id": "my_addon:my_category", // Custom category identifier, can be anything
