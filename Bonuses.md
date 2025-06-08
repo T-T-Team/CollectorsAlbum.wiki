@@ -152,7 +152,7 @@ Filter applied on specific category. Allows filtering on single cards by their r
       "min": 10,
       "max": 20
     }
-  }
+  },
   "item": {
     "type": "collectorsalbum:effect" // The bonus definition which should be applied when all filter conditions are passed
   }
