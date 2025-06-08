@@ -147,6 +147,10 @@ Filter applied on specific category. Allows filtering on single cards by their r
     "numbers": { // Filter for specific card numbers. Optional
       "min": 30,
       "max": 30
+    },
+    "categoryPoints": { // Since 2.4.0. Filter for card points accumulated within the category
+      "min": 10,
+      "max": 20
     }
   }
   "item": {
