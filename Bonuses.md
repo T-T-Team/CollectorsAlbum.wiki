@@ -43,7 +43,11 @@ Allows you to add custom attribute modifier to specific attribute.
     "id": "namespace:my_custom_modifier", // Modifier identifier, defined by you
     "amount": 10, // Attribute modifier amount to be applied
     "operation": "add_value" // Mathematical operation for the amount field - one of "add_value", "add_multiplied_base" or "add_multiplied_total"
-  }
+  },
+  "label": { // custom text component
+    "translate": "my.localization.key" // translation key to be used
+  },
+  "contextual": false // works only in conjuction with translatable labels, adds modifier value as translation argument
 }
 ```
 </details>
