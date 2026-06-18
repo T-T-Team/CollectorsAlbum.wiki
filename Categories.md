@@ -17,7 +17,7 @@ Categories are used to group specific cards together - for example mob related c
     "name": "My Custom Category", // Name for your custom category
     "translate": false, // Whether the name attribute should be used as translation key
     "pageOrder": 450, // Ordering of this category - default categories are between 100-500
-    "styles": [ "red" ] // Text styles to be applied to display name
+    "color": "red" // Color used for this category. Supports both hex codes (#FF0000) or common minecraft color codes such as "red", "green"
   },
   "template": {
     "backgroundTexture": { // The album category background texture settings
