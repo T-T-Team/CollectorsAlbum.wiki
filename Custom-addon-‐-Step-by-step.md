@@ -1,13 +1,13 @@
 This guide will help you to create your datapack for this mod. Target of this guide will be adding new album category for minecraft dyes which will give you Speed III mob effect when fully completed.
 
 Quick page navigation
-- [Directory structure](https://github.com/T-T-Team/CollectorsAlbum/wiki/Custom-datapack-%E2%80%90-Step-by-step#directories)
-- [Adding category](https://github.com/T-T-Team/CollectorsAlbum/wiki/Custom-datapack-%E2%80%90-Step-by-step#defining-new-card-category)
-- [Adding cards](https://github.com/T-T-Team/CollectorsAlbum/wiki/Custom-datapack-%E2%80%90-Step-by-step#defining-new-cards)
-- [Link cards to category](https://github.com/T-T-Team/CollectorsAlbum/wiki/Custom-datapack-%E2%80%90-Step-by-step#adding-new-cards-into-category)
-- [Adding bonus for category](https://github.com/T-T-Team/CollectorsAlbum/wiki/Custom-datapack-%E2%80%90-Step-by-step#defining-new-bonus)
-- [Adding custom pack drops](https://github.com/T-T-Team/CollectorsAlbum/wiki/Custom-datapack-%E2%80%90-Step-by-step#custom-card-pack)
-- [Adding custom pack into mob drops](https://github.com/T-T-Team/CollectorsAlbum/wiki/Custom-datapack-%E2%80%90-Step-by-step#adding-custom-pack-into-mob-drops)
+- [Directory structure](https://github.com/T-T-Team/CollectorsAlbum/wiki/Custom-addon-%E2%80%90-Step-by-step#directories)
+- [Adding category](https://github.com/T-T-Team/CollectorsAlbum/wiki/Custom-addon-%E2%80%90-Step-by-step#defining-new-card-category)
+- [Adding cards](https://github.com/T-T-Team/CollectorsAlbum/wiki/Custom-addon-%E2%80%90-Step-by-step#defining-new-cards)
+- [Link cards to category](https://github.com/T-T-Team/CollectorsAlbum/wiki/Custom-addon-%E2%80%90-Step-by-step#adding-new-cards-into-category)
+- [Adding bonus for category](https://github.com/T-T-Team/CollectorsAlbum/wiki/Custom-addon-%E2%80%90-Step-by-step#defining-new-bonus)
+- [Adding custom pack drops](https://github.com/T-T-Team/CollectorsAlbum/wiki/Custom-addon-%E2%80%90-Step-by-step#custom-card-pack)
+- [Adding custom pack into mob drops](https://github.com/T-T-Team/CollectorsAlbum/wiki/Custom-addon-%E2%80%90-Step-by-step#adding-custom-pack-into-mob-drops)
 
 # Directories
 So first we need to create basic folder structure. We will start by creating new directory and call it `dyes_addon` (as we are adding dye category). You will ofcourse name it according to you.
