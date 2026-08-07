@@ -2,6 +2,8 @@ Cards are one of the main structures of this mod. They are used to link card dec
 
 Adding cards is restricted for only existing items, however in case you want to add completely new items, you can do so using [KubeJS](https://kubejs.com/wiki/tutorials/item-registry) and then assign cards to newly added items.
 
+Since mod version 2.8.0 you can also utilize any of the 90 blank cards provided by default. Just remember to change the name/texture with resourcepack
+
 # Data path
 `/data/<namespace>/album/cards`
 
